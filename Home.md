@@ -21,3 +21,4 @@ This app hasn't medical recomendations. You should ask to nutrition experts to m
 * https://www.aditivos-alimentarios.com/
 * https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=celex%3A32011R1129#d1e34-5-1
 * http://www.fao.org/gsfaonline/additives/index.html?lang=es
+* https://e-aditivos.com/
