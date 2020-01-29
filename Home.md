@@ -23,3 +23,4 @@ This app hasn't medical recomendations. You should ask to nutrition experts to m
 * http://www.fao.org/gsfaonline/additives/index.html?lang=es
 * https://e-aditivos.com/
 * http://www.aecosan.msssi.gob.es/AECOSAN/web/para_el_consumidor/ampliacion/aditivos.htm
+* https://www.who.int/es/news-room/fact-sheets/detail/food-additives
